@@ -1,0 +1,7 @@
+03_V24/project/V20/work/
+*.blend*
+*.zip
+*.mp4
+.env*
+__pycache__/
+.venv/

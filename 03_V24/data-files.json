@@ -1,0 +1,98 @@
+{
+  "actor20.npy": {
+    "bytes": 24032,
+    "sha256": "ac4d403918dc9417f0bcc78ec52daccaa1e37dd792778cc5c7ac21b19809226f"
+  },
+  "bed.npz": {
+    "bytes": 28228378,
+    "sha256": "c92722543ec4ca764bc78f2835d41e449d3b4e6c96eacaca376bbb16d346fa35"
+  },
+  "cam13.npz": {
+    "bytes": 479908,
+    "sha256": "c9bdd13b794e1be34f2aeca1cd55397fde15df938d894e32cc15984c2d94eddb"
+  },
+  "chip0.npz": {
+    "bytes": 1322,
+    "sha256": "015516e18ed6f2612552736c0bf09aaa5ab133f30371bafd1d77ce4114a57987"
+  },
+  "chip1.npz": {
+    "bytes": 1610,
+    "sha256": "a348cbfdfda24e06e8ef105cb79690d4e6ef4bf8692ffe3e79cd5e1fb792b5ba"
+  },
+  "chip2.npz": {
+    "bytes": 1266,
+    "sha256": "b4a575cbd403a0af985a66e569ac65201f89b102e400e2463a341f9c0d8e3b20"
+  },
+  "chip3.npz": {
+    "bytes": 1514,
+    "sha256": "352b8aac3ecff37ae4996b6ce68df598038f152cc7803c7b2b2bd704b3734b91"
+  },
+  "contact.npy": {
+    "bytes": 167456,
+    "sha256": "e892db57a6f035fdf2c7159f0bdb65b3e05cea4d4842e44b451e9345ddd167d3"
+  },
+  "cues.npy": {
+    "bytes": 191360,
+    "sha256": "1d6145fe2acbeac446b1374e64212a9256e751e46421db18c7f63be4d17ba073"
+  },
+  "earth.npz": {
+    "bytes": 16777472,
+    "sha256": "7ba52489ebdbd00c2e01d19b2521a44f7392537d165fda0b6e7cbe6b3cfa8453"
+  },
+  "envelope.npy": {
+    "bytes": 119648,
+    "sha256": "e0cf44485c0bc832d3a483909f45bbee9fb27901f46ac96887add39f1c82dac9"
+  },
+  "fields.json": {
+    "bytes": 5361,
+    "sha256": "0601781cb610b8afcb271b7a2d0a25d8fd7c0ac5bd2d295bac9bf3643bb338ef"
+  },
+  "fields.npy": {
+    "bytes": 51632048,
+    "sha256": "846a6533e8acb6688f98a501e3853ba44e990970ddc55c8b721bdd39f8af5403"
+  },
+  "hands10/fist17.npz": {
+    "bytes": 127255,
+    "sha256": "12f3aebd2874d41e340aa8a7e0304a180ed5d4e85156987ecc9e710f945c4bcc"
+  },
+  "meshes10.npz": {
+    "bytes": 25541810,
+    "sha256": "8725546c4cb9494c5b04fa41e39360eeaa5ca67341e91fe16674ff7e88d3357a"
+  },
+  "noise.npz": {
+    "bytes": 8388864,
+    "sha256": "c574f4a448500e695027e82702bef83d6754d86af9d3b931adf42daacb3ed250"
+  },
+  "ref_stats.npy": {
+    "bytes": 669440,
+    "sha256": "6da61e3996aeda6e5b3c8a5e7f5420acf3e76d32163fba38201ba782b5e9ae42"
+  },
+  "roll7.npy": {
+    "bytes": 981664,
+    "sha256": "336052298af8f3916a694325395c3c0e9fce962937ea10653c59841da9312583"
+  },
+  "sculpt.npz": {
+    "bytes": 17393974,
+    "sha256": "5c3fc3719522a2b9310b47711cc253ab5eec3a5c1daf57e5f3676841af765ffe"
+  },
+  "silk19.npy": {
+    "bytes": 156188864,
+    "sha256": "e26d3f3033650af357ebcb81cbe31b860e78989518ecdc8964cd9002747df76a"
+  },
+  "speech.npy": {
+    "bytes": 95744,
+    "sha256": "5e63bbef205cd8735c17dabc69beac03bbdc40101b05f0775a540e8407cf5dca"
+  },
+  "stones.npz": {
+    "bytes": 40323186,
+    "sha256": "c5d7b9b7bc1c55798ac42184ab2834dd2b9bcd7d935d4a8a2c8415b974da398a"
+  },
+  "take13.npz": {
+    "bytes": 81552330,
+    "sha256": "234881f84b6534e0c7461aad43c4aaadea4ea112a679b59c3819735c15068423"
+  },
+  "wall.npz": {
+    "bytes": 16363770,
+    "sha256": "98979af24e26eada464bf2c61cb361c102c5dc3465fe557c0fba4c5044a716ca"
+  }
+}
